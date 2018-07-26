@@ -94,5 +94,5 @@ Cá nhân: khách hàng hiện đang sinh sống và làm việc tại TP.Hồ C
 Công ty/Doanh Nghiệp: đặt cọc 300.000 đồng nhận điện thoại nokia 130, tiền đặt cọc này được trừ dần vào tiền cước 50.000 đồng trong vòng 6 tháng kể từ tháng thứ 7 sau tháng hòa mạng.
 Công Ty/Doanh Nghiệp: Công ty hiện đang hoạt động hoặc có chi nhánh hoạt động tại TP.Hồ Chí Minh, người đại diện pháp luật ký tên và đóng giấu vào bộ hợp đồng vinaphone.
 không nợ cước trên hệ thống vinaphone.
-Website: http://vinaphonetphcm.com - Hotline: 0888111799
+## Website: http://vinaphonetphcm.com - Hotline: 0888111799
 ![Goi mien phi 10 phut](http://vinaphonetphcm.com/files/assets/vinaphonetrasaukhuyenmai.png)
