@@ -5,7 +5,7 @@
 » Tặng điện thoại Nokia 2 sim 2 sóng trị giá 600.000 đồng khi hòa mạng mới sim Vinaphone
 » Hotline 0888111799 hỗ trợ đăng ký miễn phí tận nơi, nhận sim và máy ngay khi đăng ký.
 ![Nokia 130](http://vinaphonetphcm.com/files/assets/dangkysimvinatangnokia.png)
-## [Gói cước vinaphone trả sau Công Ty](http://vinaphonetphcm.com/vinaphone-tra-sau-cho-cong-ty-bid551.html).........................................................................
+## [Gói cước vinaphone trả sau Công Ty](http://vinaphonetphcm.com/vinaphone-tra-sau-cho-cong-ty-bid551.html)
 Gói Vinaphone DN45: 
 Miễn phí 10 phút gọi đầu tới mạng Vinaphone và cố đinh VNPT toàn quốc, miễn phí 1.500 phút/tháng, giá cước 94.000đ/tháng
 
@@ -31,8 +31,10 @@ Gọi miễn phí tất cả các mạng: Viettel, Mobifone, Vinaphone… cố �
 Miễn phí 500 SMS tới tất cả các mạng.
 Sử dụng internet tốc độ cao là 6GB (hết tốc độ cao giảm băng thông không phát sinh cước).
 Cước phí 338.000 đồng/tháng.
+
 ![Khuyến mãi VinaPhone](http://vinaphonetphcm.com/files/assets/goi_cuoc_cuu_long_vinaphone.jpg)
-[Gói cước vinaphone trả sau cho cá nhân](http://vinaphonetphcm.com/vinaphone-tra-sau-ca-nhan-bid552.html)..........................................................
+
+## [Gói cước vinaphone trả sau cho cá nhân](http://vinaphonetphcm.com/vinaphone-tra-sau-ca-nhan-bid552.html)
 Gói Alo65
 Miễn phí 10 phút đầu gọi mạng Vinaphone và cố định VNPT toàn quốc, miễn phí 1.500 phút/tháng, cước phí 114.000 đồng/tháng.
 
