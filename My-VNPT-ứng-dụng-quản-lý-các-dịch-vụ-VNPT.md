@@ -48,15 +48,15 @@ Tìm [danh sách cửa hàng VNPT](http://fibervnnvnpt.com/diem-giao-dich-vnpt-b
 
 Đăng ký dịch vụ giá trị gia tăng
 
-[myvnpt6](http://vinaphonetphcm.com/files/assets/myvnpt6.png)
+![myvnpt6](http://vinaphonetphcm.com/files/assets/myvnpt6.png)
 
 Lựa chọn nhóm dịch vụ GTGT
 
-![http://vinaphonetphcm.com/files/assets/myvnpt.png](myvnpt)
+![myvnpt 7](http://vinaphonetphcm.com/files/assets/myvnpt.png)
 
 Xem thông tin chi tiết gói cước
 
-![http://vinaphonetphcm.com/files/assets/myvnpt8.png](myvnpt8)
+![myvnpt8](http://vinaphonetphcm.com/files/assets/myvnpt8.png)
 
 Đăng ký dịch vụ GTGT dành cho thuê bao VinaPhone ngay trên ứng dụng.
 Tham khảo thêm tại website: **http://vinaphonetphcm.com/my-vnpt-ung-dung-quan-ly-cac-dich-vu-vnpt-bid705.html**
