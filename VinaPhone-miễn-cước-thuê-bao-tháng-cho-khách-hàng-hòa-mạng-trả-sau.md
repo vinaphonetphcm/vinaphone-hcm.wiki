@@ -7,7 +7,7 @@ Giờ đây, khi [hòa mạng VinaPhone trả sau](http://vinaphonetphcm.com/die
 
 Gói cước ECO VinaPhone áp dụng cho thuê bao trả sau hòa mạng mới hoặc chuyển từ thuê bao trả trước sang trả sau.
 
-![ECO](http://fibervnnvnpt.com/files/assets/goicuoceco69.jpg)
+![Vinaphone eco](http://vinaphonetphcm.com/files/assets/sim_vinaphone_eco169.jpg)
 
 [VinaPhone miễn phí cước thuê bao](http://vinaphonetphcm.com/cac-goi-cuoc-tra-sau-vinaphone-mien-phi-cuoc-thue-bao-thang-bid701.html) tháng cho khách hàng đăng ký gói ECO
 Các [gói cước VinaPhone được miễn cước thuê bao tháng](http://vinaphonetphcm.com/goi-cuoc-vinaphone-tra-sau-eco-duoc-mien-phi-cuoc-thue-bao-thang-bid673.html)
