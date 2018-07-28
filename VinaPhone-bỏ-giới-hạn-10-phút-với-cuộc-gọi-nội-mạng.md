@@ -20,12 +20,19 @@ Tổng thời lượng cuộc gọi đảm bảo không vượt quá ưu đãi t
 - Nhiều gói cước trả sau được miễn phí cước thuê bao tháng.
 
 ## Tham khảo thêm các nội dung [khuyến mãi cho thuê bao trả sau VinaPhone](http://vinaphonetphcm.com/khuyen-mai-vinaphone-tra-sau-bid684.html)
+
 Đăng ký sim VinaPhone trả sau tặng điện thoại Nokia
+
 Khuyến mãi VinaPhone trả sau cho Công ty
+
 Khuyến mãi VinaPhone trả sau cho Cá nhân
+
 Gói cước trả sau VinaPhone miễn phí cước thuê bao tháng
+
 Gói cước Thương Gia VinaPhone ưu đãi "Khủng"
+
 Website: http://vinaphonetphcm.com
+
 Hotline: 0888111799
 
 ![Nokia 130](http://vinaphonetphcm.com/files/assets/dangkysimvinatangnokia.png)
