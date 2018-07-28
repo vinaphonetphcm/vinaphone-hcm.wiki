@@ -4,8 +4,11 @@
 # [VinaPhone bỏ giới hạn 10 phút mỗi cuộc gọi](http://vinaphonetphcm.com/vinaphone-bo-gioi-han-10-phut-voi-cuoc-goi-noi-mang-bid703.html)
 ## [Bỏ giới hạn 10 phút](http://vinaphonetphcm.com/vinaphone-bo-gioi-han-10-phut-voi-cuoc-goi-noi-mang-bid703.html) với cuộc gọi nội mạng trong các gói trả sau VinaPhone
 Nhằm khuyến khích Khách hàng sử dụng dịch vụ di động trả sau nhiều ưu đãi, VinaPhone bỏ giới hạn 10 phút/cuộc gọi nội mạng VNPT/VNP trong các gói trả sau VinaPhone.
+
 Thời gian áp dụng: Từ 27/04/2018 đến khi có thông báo mới.
+
 Đối tượng áp dụng: Thuê bao di động trả sau đang sử dụng toàn bộ các gói ALO/Tích hợp trả sau Vinaphone (bao gồm cả gói trả sau toàn quốc và cục bộ).
+
 ### Nội dung thay đổi:
 [Không giới hạn số phút](http://vinaphonetphcm.com/vinaphone-bo-gioi-han-10-phut-voi-cuoc-goi-noi-mang-bid703.html)/cuộc gọi nội mạng (gồm cả hướng VNPT, VNP) trong các gói ALO/Tích hợp trả sau VinaPhone.
 Tổng thời lượng cuộc gọi đảm bảo không vượt quá ưu đãi tổng ưu đãi hướng nội mạng của gói.
