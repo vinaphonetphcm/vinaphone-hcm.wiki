@@ -1,4 +1,5 @@
 ![VinaPhone TPHCM](http://vinaphonetphcm.com/files/assets/vinaphonetrasaukhuyenmai.png)
+
 [VinaPhone bỏ giới hạn 10 phút với cuộc gọi nội mạng](http://vinaphonetphcm.com/vinaphone-bo-gioi-han-10-phut-voi-cuoc-goi-noi-mang-bid703.html)
 # [VinaPhone bỏ giới hạn 10 phút mỗi cuộc gọi](http://vinaphonetphcm.com/vinaphone-bo-gioi-han-10-phut-voi-cuoc-goi-noi-mang-bid703.html)
 ## [Bỏ giới hạn 10 phút](http://vinaphonetphcm.com/vinaphone-bo-gioi-han-10-phut-voi-cuoc-goi-noi-mang-bid703.html) với cuộc gọi nội mạng trong các gói trả sau VinaPhone
