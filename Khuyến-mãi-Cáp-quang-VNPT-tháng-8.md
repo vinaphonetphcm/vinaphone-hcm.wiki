@@ -1,4 +1,4 @@
-[KHUYẾN MÃI CÁP QUANG VNPT THÁNG 8](http://fibervnnvnpt.com/khuyen-mai-cap-quang-vnpt-tai-hcm-bid534.html)
+# [KHUYẾN MÃI CÁP QUANG VNPT THÁNG 8](http://fibervnnvnpt.com/khuyen-mai-cap-quang-vnpt-tai-hcm-bid534.html)
 
 (Áp dụng từ ngày 01 tháng 08 đến 31/08/2018).
 
@@ -8,7 +8,7 @@ Bảng giá cước và chương trình khuyến mãi dưới đây chỉ áp d�
 
 ![vnpt hcm](http://fibervnnvnpt.com/files/assets/thuonghieuvnpt.png)
 
-Thủ tục lắp đặt [cáp quang VNPT](http://fibervnnvnpt.com) HCM
+## Thủ tục lắp đặt [cáp quang VNPT](http://fibervnnvnpt.com) HCM
 
 ⇒ Khách hàng cá nhân, hộ gia đình: CMND photo.
 
@@ -16,7 +16,8 @@ Thủ tục lắp đặt [cáp quang VNPT](http://fibervnnvnpt.com) HCM
 
 ⇒ Khách hàng Công ty: GPKD photo.
 
-Ưu đãi cho khách hàng trả trước cước
+
+## **Ưu đãi cho khách hàng trả trước cước**
 
 Trả trước 06 tháng cước miễn 100% phí lắp đặt + giảm thêm 15% giá cước gốc.
 
