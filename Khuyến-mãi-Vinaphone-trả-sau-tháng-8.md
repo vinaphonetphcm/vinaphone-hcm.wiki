@@ -1,5 +1,5 @@
-
 ![Khuyến mãi VinaPhone trả sau](http://vinaphonetphcm.com/files/tin/684_200/jpg/khuyen-mai-vinaphone-tra-sau-tang-dien-thoai-nokia.jpg)
+
 Dưới đây là danh sách gói cước ưu đãi trong chương trình [khuyến mãi Vinaphone trả sau tháng 8](http://vinaphonetphcm.com/khuyen-mai-vinaphone-tra-sau-bid684.html) dành cho khách hàng Cá nhân và Doanh nghiệp tại TPHCM:
 ## 1. Gói cước [khuyến mãi trả sau Vinaphone tháng 8](http://vinaphonetphcm.com/khuyen-mai-vinaphone-tra-sau-bid684.html)/2017 dành cho khách hàng Cá nhân
 
